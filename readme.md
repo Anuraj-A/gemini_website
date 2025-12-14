@@ -29,52 +29,44 @@ gemini_website/
 ```
 
 ## 🚀 Setup & Installation
-1. Prerequisites
+#### 1. Prerequisites
+```
 Python 3.x installed on your system.
-
 A Google Gemini API Key (Get it from Google AI Studio).
-
-2. Install Dependencies
-Open your terminal and install the required libraries, including python-dotenv for security:
-
-Bash```
-
+```
+#### 2. Install Dependencies
+- Open your terminal and install the required libraries, including python-dotenv for security:
+```
 pip install flask google-generativeai python-dotenv
 ```
-3. Configure Security (.env)
-Create a file named .env in your project folder and add your API key there. This prevents your key from being hardcoded in your script.
-
-File: .env
-
-Plaintext
-
+#### 3. Configure Security (.env)
+- Create a file named .env in your project folder and add your API key there. This prevents your key from being hardcoded in your script.
+- File: .env
+```
 GEMINI_API_KEY=AIzaSyDxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-4. Check Available Models (Optional)
-To see which Gemini models your API key has access to (e.g., gemini-pro, gemini-1.5-flash), run the helper script:
-
-Bash```
-
+```
+#### 4. Check Available Models (Optional)
+- To see which Gemini models your API key has access to (e.g., gemini-pro, gemini-1.5-flash), run the helper script:
+```
 python list.py
 ```
-Use one of the model names listed in the output inside your app.py file.
+- Use one of the model names listed in the output inside your app.py file.
 
-5. Run the Application
-Start the Flask server:
-
-Bash```
-
+#### 5. Run the Application
+- Start the Flask server:
+```
 python app.py
 ```
-6. Access the Chatbot
-Open your web browser and navigate to:
-
+#### 6. Access the Chatbot
+- Open your web browser and navigate to:
+```
 [http://127.0.0.1:5000](http://127.0.0.1:5000)
-
+```
 
 ## 🔮 Future Improvements
-Add "Streaming" responses (text appears character-by-character).
-Add Markdown support to render code blocks and lists nicely in the chat.
-Implement chat history memory so the AI remembers previous context.
+- Add "Streaming" responses (text appears character-by-character).
+- Add Markdown support to render code blocks and lists nicely in the chat.
+- Implement chat history memory so the AI remembers previous context.
 
 -------------------------------------------------------------------------------------------
-Created by Anuraj as a learning initiative for AI integration.
+Created by Anuraj-A as a learning initiative for AI integration.
